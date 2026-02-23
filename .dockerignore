@@ -1,0 +1,10 @@
+.git
+.gitignore
+.github
+.env
+.env.local
+.vscode
+.idea
+*.swp
+.DS_Store
+README.md
